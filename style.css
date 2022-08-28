@@ -1,0 +1,263 @@
+body{
+    font-family: 'Roboto', sans-serif;
+    text-shadow: 0px 0px 10px #0B5467;
+    color: #fff;
+    font-size: 32px;
+  }
+  h1{
+    font-size: 52px;
+  
+  }
+  
+  h2{
+    text-align: center;
+    font-size: 45px;
+  
+  }
+  
+  
+  .dark{
+    background-color: rgb(159, 226, 191, 0.3);
+    border-radius:50px;  
+    background-repeat: no-repeat;
+    background-position: bottom right;
+    padding: 40px;
+  }
+  .main{
+    width: 1024px;
+    height: 768px;
+    overflow: hidden;
+  }
+  .menu{
+    width: 256px;
+    height: 768px;
+    text-align: center;
+  }
+  .menu ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+  }
+  a.button{
+    display: inline-block;
+    width: 100%;
+    border-radius: 20px;
+    background-color: #0b5567de;
+    color: #fff;
+    text-decoration: none;
+    text-align: center;
+    padding: 10px 0;
+    margin-bottom: 20px;
+  }
+  a.button:hover{
+    background-color: #fff;
+    color: #888;
+  }
+  a.button:active{
+    background-color: #fff;
+    color: #888;
+    box-shadow: 0px 0px 50px #00d2ff;
+  }
+  
+  /* a.imgLink{
+    width: 10%;
+    border-radius: 20px;
+    color: rgba(255, 255, 255, 0);
+    text-decoration: none;
+    text-align: center;
+   
+   margin: 20px;
+    
+   
+    border: 3px solid rgba(68, 68, 68, 0);
+    text-shadow: none;
+    display: inline-block;
+  }
+  a.imgLink:hover{
+    border: 3px solid rgba(255, 255, 255, 0);
+  
+    transform: scale(1.1)
+  } */
+  
+  
+  a.leftmenulink{
+    width: 100%;
+    border-radius: 20px;
+    color: #fff;
+    text-decoration: none;
+    text-align: center;
+    padding: 10px 0;
+    margin-bottom: 20px;
+    background-color: #444;
+    border: 3px solid #444;
+    text-shadow: none;
+    display: block;
+  }
+  
+  a.leftmenulink:hover{
+    border: 3px solid #fff;
+        background-color: #444;
+  }
+  
+  a.imgLink{
+  
+     color: #fff;
+    text-decoration: none;
+    text-align: center;
+    padding: 10px 0px;
+    margin-bottom: 30px;
+    display:inline;
+  }
+  
+  /* a.imgLink:hover{
+    background-color: rgb(147, 40, 197);
+    border-radius: 20px;
+    
+   
+  } */
+  
+  
+  .code{
+    white-space: pre;
+    font-size: 0.7em;
+    background-color: #000;
+    margin-bottom: 30px;
+  }
+  .next,.prev{
+    position: absolute;
+    bottom: 0px;
+    right: 30px;
+    display: inline-block;
+    width: auto !important;
+    padding: 20px 30px !important;
+  }
+  .prev{
+    right: auto;
+    left: 30px;
+  }
+  #page1{
+    position: relative;
+    height: 100%;
+  }
+  #page2, #page3, #page4, #page5, #page7, #page8, #page6{
+    display: none;
+    position: relative;
+    height: 100%;
+  }
+  .slide{
+    height:100%;
+  }
+  .slide:target #page1{
+    display: none;
+  }
+  #slide2:target #page2{
+    display: block;
+  }
+  #slide3:target #page3{
+    display: block;
+  }
+  #slide4:target #page4{
+    display: block;
+  }
+  
+  #slide5:target #page5{
+      display: block;
+    }
+  
+    #slide6:target #page6{
+      display: block;
+    }
+  
+    #slide7:target #page7{
+      display: block;
+    }
+  
+    #slide8:target #page8{
+      display: block;
+    }
+  
+  #page6 ul{
+    list-style-type: square;
+    margin: 10px;
+    font-size: 1.1em;
+    margin: 5px;
+    
+    
+  }
+  
+  
+  
+  
+  /* center button only */
+  
+  a.cbutton{
+    display: inline-block;
+    width: 100%;
+    border-radius: 20px;
+    background-color: #0B5467;
+    color: #fff;
+    text-decoration: none;
+    text-align: center;
+    padding: 10px 0;
+    margin-bottom: 65px;
+  }
+  a.cbutton:hover{
+    background-color: #fff;
+    color: #888;
+  }
+  a.cbutton:active{
+    background-color: #fff;
+    color: #888;
+    box-shadow: 0px 0px 50px #00d2ff;
+  }
+  
+  
+  a.pageno{
+    font-size: 22px;
+    display: inline;
+    background-color: #fff;
+    border-radius: 50px;
+    opacity: 0.6;
+    color: #0B5467;
+    position: absolute;
+    bottom: 60px;
+    left: 20px;
+    display: inline-block;
+    width: auto !important;
+    padding: 10px 20px !important;
+  }
+  
+  a.pageno-center{
+    font-size: 22px;
+    display: inline;
+    background-color: #fff;
+    border-radius: 50px;
+    opacity: 0.6;
+    color: #0B5467;
+    position: absolute;
+    bottom: 60px;
+    left: 460px;
+    display: inline-block;
+    width: auto !important;
+    padding: 10px 20px !important;
+  }
+  
+  a.pageno-right{
+    font-size: 22px;
+    display: inline;
+    background-color: #fff;
+    border-radius: 50px;
+    opacity: 0.6;
+    color: #0B5467;
+    position: absolute;
+    bottom: 60px;
+    right: 20px;
+    display: inline-block;
+    width: auto !important;
+    padding: 10px 20px !important;
+  }
+  
+  
+  
+  
+  

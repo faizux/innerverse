@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>InnerVRse - Relax in VR</title>
+    <link rel="icon" type="image/x-icon" href="/img/fav-01.png">
+    <meta name="description" content="Splash Innerverse">
+    <script src="https://aframe.io/releases/1.0.4/aframe.min.js"></script>
+
+
+    <script>
+        
+    AFRAME.registerComponent("exp-btn", {
+      schema: {
+        default: ""
+      },
+      init: function() {
+        var data = this.data;
+        var el = this.el;
+        var imgvar = document.querySelector("#exp-button");
+
+        el.addEventListener("mouseenter", function() {
+          imgvar.setAttribute("src", "#vrbtn-hover");
+        })
+        
+        el.addEventListener("mouseleave", function() {
+         imgvar.setAttribute("src", "#vrbtn-active");});
+
+         el.addEventListener("click", function() {
+            window.location.href = "./home.html";});
+      }
+
+
+    });
+    </script>
+
+
+
+  </head>
+  <body>
+    <a-scene background="color: #fff" loading-screen="enabled:false">
+      <a-assets>
+    
+
+        <img id="ui4" src="content/3Dassets/img/FinalSplash.png" >
+
+       <img id="vrbtn-active" src="content/3Dassets/img/button.png">
+       <img id="vrbtn-hover" src="content/3Dassets/img/hvrbutton.png">
+       
+      </a-assets>
+
+      <a-image  id="exp-button" src="#vrbtn-active" material="alphaTest: 0.1" scale="1 0.25 1" position="-0.124 -1.380 -1.585" rotation="-30 0 0" exp-btn="" ></a-image>
+
+<a-curvedimage src="#ui4" radius="5.7" theta-length="180" height="9"
+                     rotation="0 90 0" scale="1.2 1.2 1.2" position="-0.052 0 4.952"
+                     geometry="height:5.05;radius:7.24;segmentsRadial:360;thetaLength:80;thetaStart:50;segmentsHeight:15" ></a-curvedimage>
+     
+
+    <a-text position="-3.87957 -3.58733 0" value="Designed &amp; Developed by Faizul Hassan" rotation="-90 0 0" scale="2 2 2" text=""></a-text>     
+     <a-entity position="0 0 1.5">
+       
+
+       <a-sky id="video-360" src="content/3Dassets/img/sky.jpeg" radius="5000"
+       rotation="0 0 0" animation="property: rotation; to: 0 360 0; loop: true; dur: 100000"
+       animation__fade="property: components.material.material.color; type: color; from: #FFF; to: #000; dur: 300; startEvents: fade"
+             animation__fadeback="property: components.material.material.color; type: color; from: #000; to: #FFF; dur: 300; startEvents: animationcomplete__fade"
+       ></a-sky>
+
+
+      
+
+      </a-entity>
+ 
+      <a-entity camera="fov:98" look-controls="pointerLockEnabled:true" wasd-controls="enabled:false">
+        <a-cursor
+          id="cursor"
+          animation__click="property: scale; startEvents: click; from: 0.1 0.1 0.1; to: 1 1 1; dur: 150"
+          animation__fusing="property: fusing; startEvents: fusing; from: 1 1 1; to: 0.1 0.1 0.1; dur: 1500"
+          event-set__mouseenter="_event: mouseenter; color: springgreen"
+          event-set__mouseleave="_event: mouseleave; color: black"
+          raycaster="objects: #exp-button; showLine:true"></a-cursor>
+         
+
+      
+      </a-entity>
+     
+    
+    </a-scene>
+  </body>
+</html>
