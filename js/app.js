@@ -418,7 +418,7 @@
     function glow(id) { if (p.hover && p.hover.id === id) { c.shadowColor = 'rgba(95,242,160,0.9)'; c.shadowBlur = 24; } }
     glow('toggleui'); drawImg(c, S.uiHidden ? 'assets/ui/showui.png' : 'assets/ui/hideui.png', hx, cy - hh / 2, hw, hh);
     c.shadowBlur = 0; c.shadowColor = 'transparent'; p.hit('toggleui', hx + 20, cy - hh / 2 + 20, hw - 40, hh - 40);
-    glow('sound'); drawImg(c, mixer.muted ? 'assets/ui/sound-off.png' : 'assets/ui/sound-on.png', sx, cy - sw / 2, sw, sw);
+    glow('sound'); drawImg(c, mixer.muted ? 'assets/ui/sound-on.png' : 'assets/ui/sound-off.png', sx, cy - sw / 2, sw, sw);
     c.shadowBlur = 0; c.shadowColor = 'transparent'; p.hit('sound', sx + 20, cy - sw / 2 + 20, sw - 40, sw - 40);
     if (S.screen === 'session') {
       gpill(c, p, 'end', 'END', hx - 200, cy - 44, 200, 88);
