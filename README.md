@@ -1,8 +1,8 @@
 # InnerVRse
 
-Guided breathing in calm, hand-built VR worlds. Runs in the browser on desktop, phones (move the phone to look around) and WebXR headsets such as Meta Quest.
+Guided breathing in calm 360° video landscapes. Runs in the browser on desktop, phones (move the phone to look around) and WebXR headsets such as Meta Quest.
 
-- **6 procedural worlds:** Dawn Shore, Moonlit Lake, Northern Lights, Firefly Forest, Deep Blue and Desert Dusk. Each is built from small GLSL shaders, with no textures or models to download.
+- **11 360° video landscapes:** Sunlit Beach (from the 2022 original), Mossy Falls, Lavender Fields, Alpine Lake, Winter Creek, Valley Sunrise, Sparkling Bay, Crystal Lake, Forest Meadow, White Dunes and Arctic Shore.
 - **In-world UI:** curved glass panels around you (navigation, content and sound mixer), as in the 2022 original. They work with the mouse, touch and VR laser pointers.
 - **Noisli-style sound library:** 16 layerable sounds (rain, thunder, wind, waves, stream, birds, night, fire, café, train, boat, underwater, music and white, pink and brown noise), each with its own volume, plus presets. The recorded loops are CC0, CC BY or public domain (see `assets/sounds/CREDITS.md`). The noise, underwater and music sounds are synthesised live.
 - **Breathing guide:** Calm (4·6), Box (4·4·4·4) and Relax (4·7·8) rhythms, with a glowing orb that grows and shrinks with your breath, plus optional chimes.
@@ -32,5 +32,7 @@ ffmpeg -i assets/video/name.mp4 -frames:v 1 -vf scale=2048:1024 assets/video/nam
 Then add a `type: 'video'` entry in `js/scenes.js` (the format is documented at the top of that file). Only use footage you have the rights to publish.
 
 ## Credits
+
+360° footage: preview clips by [Atmosphaeres](https://www.atmosphaeres.com/), except Sunlit Beach.
 
 Designed and built by Faizul Hassan · built in 2022; library upgrades, fixes and minor tweaks in 2026.
