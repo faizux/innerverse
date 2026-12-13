@@ -1,0 +1,22 @@
+@font-face { font-family: 'Fraunces'; src: url(../assets/fonts/fraunces.woff2) format('woff2'); font-weight: 300 500; font-display: block; }
+@font-face { font-family: 'Roboto'; src: url(../assets/fonts/roboto.woff2) format('woff2'); font-weight: 400 700; font-display: block; }
+@font-face { font-family: 'Inter'; src: url(../assets/fonts/inter.woff2) format('woff2'); font-weight: 400 700; font-display: block; }
+
+html, body { margin: 0; height: 100%; background: #0a0f1e; overflow: hidden; font-family: 'Inter', system-ui, sans-serif; color: #fff; }
+a-scene { position: fixed !important; inset: 0; }
+.a-enter-vr, .a-enter-ar { display: none !important; }
+
+#loader { position: fixed; inset: 0; z-index: 30; display: grid; place-content: center; justify-items: center; gap: 18px; background: radial-gradient(circle at 50% 45%, #12324a 0%, #0a0f1e 70%); transition: opacity 1s ease, visibility 0s 1s; }
+#loader p { margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: 28px; letter-spacing: .02em; opacity: .9; }
+.loader__orb { width: 64px; height: 64px; border-radius: 50%; background: radial-gradient(circle at 38% 35%, #fff, #7ff3e6 45%, rgba(127,243,230,0) 72%); box-shadow: 0 0 40px #7ff3e6; animation: breathe 4s ease-in-out infinite; }
+@keyframes breathe { 0%, 100% { transform: scale(.7); opacity: .7; } 50% { transform: scale(1.1); opacity: 1; } }
+.is-ready #loader { opacity: 0; visibility: hidden; }
+
+.vr-btn { position: fixed; right: 20px; bottom: 20px; z-index: 20; font: 700 15px/1 'Inter', sans-serif; letter-spacing: .08em; color: #fff; padding: 12px 16px; border-radius: 10px; border: 2px solid rgba(255,255,255,.85); background: rgba(10, 20, 30, .35); cursor: pointer; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+.vr-btn:hover { background: rgba(255,255,255,.2); }
+.vr-btn:focus-visible { outline: 2px solid #7ff3e6; outline-offset: 3px; }
+.in-vr .vr-btn { display: none; }
+
+.hint-overlay { position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 20; margin: 0; font-size: 13px; color: rgba(255,255,255,.75); text-shadow: 0 1px 8px rgba(0,0,0,.6); pointer-events: none; transition: opacity 1s ease 6s; }
+.is-ready .hint-overlay { opacity: 0; }
+@media (prefers-reduced-motion: reduce) { .loader__orb { animation: none; } }

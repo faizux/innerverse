@@ -1,0 +1,6 @@
+_ref/
+_work/
+assets/video/downloaded video/
+*.tmp.mp4
+.DS_Store
+Thumbs.db
